@@ -1,4 +1,4 @@
-__pycache__/
+﻿__pycache__/
 *.py[cod]
 *.pyo
 .Python
@@ -16,3 +16,4 @@ dist/
 .mypy_cache/
 .ruff_cache/
 .ipynb_checkpoints/
+.mplconfig/
