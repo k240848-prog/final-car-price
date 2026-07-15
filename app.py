@@ -10,7 +10,7 @@ import streamlit as st
 
 import model_utils
 
-st.set_page_config(page_title="Car Price Simulator", page_icon="🚗", layout="wide")
+st.set_page_config(page_title="Car Price Predictor", page_icon="🚗", layout="wide")
 
 CUSTOM_CSS = """
 <style>
