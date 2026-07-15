@@ -42,7 +42,7 @@ st.markdown(CUSTOM_CSS, unsafe_allow_html=True)
 st.markdown(
     """
     <div class="app-header">
-        <h1>🚗 Car Price Simulator</h1>
+        <h1>🚗 Car Price Predictor</h1>
         <p>Estimate a used car's selling price from historical dataset patterns.
         Results are statistical estimates, not a market valuation.</p>
     </div>
